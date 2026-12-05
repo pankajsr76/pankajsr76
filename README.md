@@ -17,7 +17,7 @@
 
 <br>
 
-## `01` // System Telemetry
+## System Telemetry
 
 <div align="center">
   <img src="assets/system-telemetry.svg" alt="System Telemetry and Capability Matrix" width="100%" />
@@ -42,7 +42,7 @@ goal: Build intelligent, reliable software that creates measurable impact.
 
 <br>
 
-## `02` // Engineering Domains & Architecture
+## Engineering Domains & Architecture
 
 <div align="center">
 
@@ -74,7 +74,7 @@ flowchart LR
 
 <br>
 
-## `03` // Technology Arsenal
+## Technology Arsenal
 
 <div align="center">
 
@@ -105,7 +105,7 @@ flowchart LR
 
 <br>
 
-## `04` // Active Focus Nodes
+## Active Focus Nodes
 
 <div align="center">
 
@@ -119,7 +119,7 @@ flowchart LR
 
 <br>
 
-## `05` // GitHub Telemetry & Metrics
+## GitHub Telemetry & Metrics
 
 <div align="center">
 
@@ -148,7 +148,7 @@ flowchart LR
 
 <br>
 
-## `06` // Engineering Manifesto
+## Engineering Manifesto
 
 <details>
 <summary><b>Principles &amp; Architecture Philosophy</b></summary>
@@ -182,7 +182,7 @@ flowchart LR
 
 <br>
 
-## `07` // Establish Uplink
+## Establish Uplink
 
 <div align="center">
   <a href="https://github.com/pankajsr76"><img src="https://img.shields.io/badge/GitHub-Profile-0B1120?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub Profile" /></a>
