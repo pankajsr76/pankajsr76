@@ -1,0 +1,38 @@
+<svg width="900" height="100" viewBox="0 0 900 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0" y1="0" x2="900" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="50%" stop-color="#4C1D95" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#0891B2" stop-opacity="0.85" />
+    </linearGradient>
+    <linearGradient id="waveLine" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="50%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .wave-shift {
+      animation: wavePulse 6s ease-in-out infinite alternate;
+    }
+    @keyframes wavePulse {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(-4px); }
+    }
+  </style>
+
+  <rect x="4" y="4" width="892" height="92" rx="14" fill="#070B14" stroke="#1E293B" stroke-width="1" />
+
+  <g class="wave-shift">
+    <path d="M 4 56 Q 225 22 450 52 T 896 46 L 896 96 L 4 96 Z" fill="url(#waveGrad1)" fill-opacity="0.45" />
+    <path d="M 4 56 Q 225 22 450 52 T 896 46" stroke="url(#waveLine)" stroke-width="1.5" fill="none" />
+  </g>
+
+  <text x="450" y="42" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13" letter-spacing="3">
+    ALWAYS LEARNING  //  ALWAYS BUILDING
+  </text>
+  <text x="450" y="76" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="11" letter-spacing="1.5">
+    EOF // PANKAJ (@pankajsr76)
+  </text>
+</svg>
